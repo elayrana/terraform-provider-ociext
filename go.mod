@@ -8,7 +8,7 @@ require (
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
-	github.com/oracle/oci-go-sdk/v65 v65.131.0
+	github.com/oracle/oci-go-sdk/v65 v65.134.1
 )
 
 require (
